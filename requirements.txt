@@ -38,7 +38,7 @@ sortedcontainers==2.4.0
 streamlit==1.46.0
 tenacity==9.1.2
 toml==0.10.2
-tornado==6.5.1
+tornado==6.5.4
 trio==0.30.0
 trio-websocket==0.12.2
 typing_extensions==4.13.2
