@@ -28,7 +28,7 @@ python-dateutil==2.9.0.post0
 pytz==2025.2
 referencing==0.36.2
 regex==2024.11.6
-requests==2.32.4
+requests==2.33.0
 rpds-py==0.25.1
 selenium==4.34.2
 six==1.17.0
