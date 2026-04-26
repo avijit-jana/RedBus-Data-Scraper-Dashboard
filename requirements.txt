@@ -7,7 +7,7 @@ charset-normalizer==3.4.2
 click==8.2.1
 DateTime==5.5
 gitdb==4.0.12
-GitPython==3.1.44
+GitPython==3.1.47
 h11==0.16.0
 idna==3.10
 Jinja2==3.1.6
